@@ -77,5 +77,5 @@ https://www.figma.com/design/TcvA3v1uVfYpdbNBFd1L4p/4-API-%D1%81%D0%B0%D0%B9%D1%
 Презентация:
 https://canva.link/l19kzmnz1w3hrm0
 
-Github:
-https://drive.google.com/drive/folders/1zmiE6Yw9A7a6u7gbxT7dHZpQoSDuP8LU?hl=ru
+Google drive:
+https://drive.google.com/drive/folders/1zmiE6Yw9A7a6u7gbxT7dHZpQoSDuP8LU?usp=sharing
